@@ -1,6 +1,5 @@
-GitHub Pages user site for the alxhslm account.
+# alxhslm.github.io
 
-The CNAME file is the whole point: it makes GitHub 301 every path on
-alxhslm.github.io to alexhaslam.dev, preserving path and query, so old
-inbound links keep working. The site itself is served from the Cloudflare
-Worker in alxhslm/alexhaslam.dev.
+A redirect to [alexhaslam.dev](https://alexhaslam.dev/).
+
+The `CNAME` file is the whole point: GitHub Pages 301s every path on [alxhslm.github.io](https://alxhslm.github.io/) to the site, preserving path and query, so old inbound links keep working. It serves no content of its own.
